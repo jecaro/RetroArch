@@ -1,7 +1,7 @@
 # ./configure --disable-update_cores --disable-builtinmbedtls --enable-systemmbedtls --disable-builtinzlib --disable-update_assets --disable-update_core_info --enable-dbus --enable-egl --enable-kms --enable-wifi
 
 {
-  inputs.nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+  inputs.nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
   outputs = { self, nixpkgs }:
     let
       pkgs = nixpkgs.legacyPackages.x86_64-linux;
@@ -14,7 +14,7 @@
               pkgs.SDL2
               pkgs.alsa-lib
               pkgs.dbus
-              pkgs.ffmpeg
+              pkgs.ffmpeg_7
               pkgs.flac
               pkgs.freetype
               pkgs.libGL
